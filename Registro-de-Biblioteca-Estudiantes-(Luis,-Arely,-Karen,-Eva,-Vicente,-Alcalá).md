@@ -4,10 +4,10 @@ El objetivo de este programa es poder obtener registros acerca de los estudiante
 
 
 #Reparto de actividades
-| Integrante      | No. de control | Actividad | Fecha de entrega |
-|-----------------|----------------|-----------|------------------|
-| Adrian Martinez |                |           |                  |
-| Arely Chacon    |                |           |                  |
-| Eva Rojas       |                |           |                  |
-| Vicente Diaz    |                |           |                  |
-| Miguel Alcala   |                |           |                  |
+| Integrante      | No. de control | Actividad    | Fecha de entrega |
+|-----------------|----------------|--------------|------------------|
+| Adrian Martinez |                |diseño pagina |                  |
+| Arely Chacon    |                |              |                  |
+| Eva Rojas       |                |              |                  |
+| Vicente Diaz    |                |              |                  |
+| Miguel Alcala   |                |              |                  |
