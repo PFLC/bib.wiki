@@ -23,7 +23,17 @@ El objetivo de este programa es poder obtener registros acerca de los estudiante
 | 12/04/2017      |   xxxxxxxx     |              |     
 | 12/05/2017      |                |    xxxxx     |
 | 12/06/2017      |                |              |
-| 12/08/2017      |                |    xxxxx     |        
+| 12/08/2017      |                |    xxxxx     |      
+
+
+#Tabla para el programa
+|       Hombre    |    Mujer       | 
+|-----------------|----------------|
+| xxxxxxxxxxx     |   xxxxxxxx     |
+| xxxxxxxxxxx     |   xxxxxxxx     |      
+| xxxxxxxxxx      |                | 
+| xxxxxxxxxx      |                | 
+|xxxxxxxxxxxx     |                |       
 
 
 #Proceso de organizacion
