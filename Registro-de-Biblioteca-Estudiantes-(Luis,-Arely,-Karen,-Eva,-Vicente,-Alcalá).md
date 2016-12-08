@@ -11,3 +11,9 @@ El objetivo de este programa es poder obtener registros acerca de los estudiante
 | Eva Rojas       |                |              |                  |
 | Vicente Diaz    |                |              |                  |
 | Miguel Alcala   |                |              |                  |
+
+
+
+![](https://files.slack.com/files-tmb/T25ML5S4W-F3A5M7DMM-5f6693c813/20161028_124440_720.jpg)
+![](https://files.slack.com/files-tmb/T25ML5S4W-F39CUQY3V-c98b41b97f/20161028_124445_720.jpg)
+![](https://files.slack.com/files-tmb/T25ML5S4W-F39EUCE0J-aa7798904d/20161028_124451_720.jpg)
