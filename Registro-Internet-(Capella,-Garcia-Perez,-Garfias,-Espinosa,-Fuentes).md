@@ -22,11 +22,11 @@ SOFTWARE
 
 DISEÑO PREVISTO 
 
--Numero de control
--Materia
--Grupo
--Pop up "es correcta esta información" si o no
--Numero de maquina 
--Reloj integrado
--Tiempo de uso 
--Botón OK
+*Numero de control
+*Materia
+*Grupo
+*Pop up "es correcta esta información" si o no
+*Numero de maquina 
+*Reloj integrado
+*Tiempo de uso 
+*Botón OK
