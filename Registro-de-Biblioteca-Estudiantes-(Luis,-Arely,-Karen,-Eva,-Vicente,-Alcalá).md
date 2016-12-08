@@ -17,7 +17,7 @@ El objetivo de este programa es poder obtener registros acerca de los estudiante
 *Los estudiantes veran un solo cuadro con dos simbolos de hombre y mujer, el cual precionaran, en caso de usar teclado, touchpad, aun no se decide.*
 
 #Proceso de organizacion
-*Las siguientes imagenes son de los momentos en los que se organizaron las cosas que se haran en el programa
+*Las siguientes imagenes son de los momentos en los que se organizaron las cosas que se haran en el programa*
 
 
 
