@@ -9,7 +9,7 @@ El objetivo de este programa es poder obtener registros acerca de los estudiante
 | Adrian Martinez |    140882      |diseño pagina | Indefinido aun   |
 | Arely Chacon    |  140302        |              |                  |
 | Eva Rojas       |                |              |                  |
-| Vicente Diaz    |                |              |                  |
+| Vicente Diaz    |    14000403    |diseño del Wiki|Indefinido       |
 | Miguel Alcala   |                |              |                  |
 
 #Que va a ver el estudiante
