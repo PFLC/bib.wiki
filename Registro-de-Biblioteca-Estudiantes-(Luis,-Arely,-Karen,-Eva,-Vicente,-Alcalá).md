@@ -12,6 +12,15 @@ El objetivo de este programa es poder obtener registros acerca de los estudiante
 | Vicente Diaz    |                |              |                  |
 | Miguel Alcala   |                |              |                  |
 
+#Que va a ver el estudiante
+
+*Los estudiantes veran un solo cuadro con dos simbolos de hombre y mujer, el cual precionaran, en caso de usar teclado, touchpad, aun no se decide.*
+
+#
+
+
+
+
 
 
 ![](https://files.slack.com/files-tmb/T25ML5S4W-F3A5M7DMM-5f6693c813/20161028_124440_720.jpg)
