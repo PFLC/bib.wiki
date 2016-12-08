@@ -16,6 +16,16 @@ El objetivo de este programa es poder obtener registros acerca de los estudiante
 
 *Los estudiantes veran un solo cuadro con dos simbolos de hombre y mujer, el cual precionaran, en caso de usar teclado, touchpad, aun no se decide.*
 
+#Tabla Prevista 
+|       Fecha     |    Hombre      |    Mujer     | 
+|-----------------|----------------|--------------|
+| 12/03/2017      |   xxxxxxxx     |              |
+| 12/04/2017      |   xxxxxxxx     |              |     
+| 12/05/2017      |                |    xxxxx     |
+| 12/06/2017      |                |              |
+| 12/08/2017      |                |    xxxxx     |        
+
+
 #Proceso de organizacion
 *Las siguientes imagenes son de los momentos en los que se organizaron las cosas que se haran en el programa*
 
